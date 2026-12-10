@@ -6,13 +6,15 @@ white space. This program refuses to write anything outside that gate.
 
 import os
 
-ENTRY = """Vanilla Glazed Donuts (12)
-Dough: 500g bread flour, 50g sugar, 7g instant yeast, 8g fine salt, 250g warm milk, 1 egg, 60g soft butter. Glaze: 200g icing sugar, 60g milk, 1 tsp vanilla.
-1. Mix flour, sugar, yeast and salt. Add milk and egg and mix into a dough. Knead 5 minutes, add the butter, and knead 5 minutes more until smooth.
-2. Cover and leave to rise for 1 hour until doubled.
-3. Roll out to 1.25cm thick, cut 12 rings, and leave 30 minutes.
-4. Fry in oil at 175C/350F for about 1 minute per side until golden. Drain.
-5. Whisk the glaze ingredients, dip the warm donuts, and let the glaze set for 10 minutes."""
+ENTRY = """Brown-Butter Vanilla Donuts, 12
+Dough: 500g bread flour, 50g sugar, 7g instant yeast, 8g salt, 2g nutmeg, 270g milk, 40C/105F, 1 egg (50g), 60g soft butter. Glaze: 200g icing sugar, 30g butter, 45g milk, 5ml vanilla, 1g salt. 1.5L neutral oil.
+1. Whisk dry ingredients; add milk+egg, mix 2 min, rest 10 min.
+2. Knead 6 min; add butter in thirds; knead 6-8 min until smooth and stretchy-thin, no tearing.
+3. Rise covered 60-75 min at 24-26C until doubled; dent springs back slowly.
+4. Roll floured dough 1.25cm/1/2in thick; cut 12 rings (9cm/2.5cm cutters), reroll scraps once; set on parchment squares.
+5. Proof covered 30-40 min until puffy; dent springs back halfway.
+6. Heat oil 175C/350F; lower 2-3 in on parchment, peel off; fry 45-60 sec/side, golden, oil 170-180C; holes 30 sec. Drain on rack 2 min.
+7. Glaze: brown butter 3-4 min to amber/nutty; cool 2 min. Whisk in sugar, milk, vanilla, salt to a ribbon holding 3 sec. Dip warm tops, drip 5 sec, set 10 min. Pillowy, crisp-edged."""
 
 
 def main() -> None:
